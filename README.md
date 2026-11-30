@@ -17,7 +17,7 @@ Portal institucional multilíngue com páginas públicas, catálogo i18n por IDs
 
 ## Primeiro acesso administrativo
 
-Cadastre uma conta cidadã normalmente e guarde o ID gerado. O painel imperial requer o ID reservado `RPH-81484511-8`. Para provisionar essa conta administrativa, use o script documentado em `scripts/seed-emperor.mjs`, com uma senha definida por você no servidor. Nunca publique senhas ou arquivos `.env`.
+O painel imperial requer o ID reservado `RPH-81484511-8`. Defina `IMPERIAL_ADMIN_PASSWORD` no `.env` com pelo menos 12 caracteres e execute `npm run db:seed-emperor` para provisionar a conta. Nunca publique senhas ou arquivos `.env`.
 
 ## Recursos
 
