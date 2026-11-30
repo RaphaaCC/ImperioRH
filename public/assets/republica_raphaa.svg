@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="900" viewBox="0 0 1500 900" role="img" aria-labelledby="title description">
+  <title id="title">Bandeira da República Raphaa</title>
+  <desc id="description">Campo azul-marinho, faixa horizontal branca com filetes vermelhos e um disco azul central com uma estrela dourada de quatro pontas e quatro estrelas brancas menores.</desc>
+  <g id="campo">
+    <path fill="#112744" d="M0 0h1500v900H0z"/>
+  </g>
+  <g id="faixas">
+    <path fill="#B92F42" d="M0 318h1500v264H0z"/>
+    <path fill="#F8F7F2" d="M0 342h1500v216H0z"/>
+  </g>
+  <g id="emblema-nacional">
+    <circle cx="750" cy="450" r="230" fill="#F8F7F2"/>
+    <circle cx="750" cy="450" r="216" fill="#112744"/>
+    <g id="estrela-da-liberdade" fill="#EAC15E">
+      <path d="M750 289 783 417 911 450 783 483 750 611 717 483 589 450 717 417Z"/>
+    </g>
+    <g id="quatro-estrelas" fill="#F8F7F2">
+      <path id="estrela-noroeste" d="M650 327 656 343 672 343 659 353 664 369 650 359 636 369 641 353 628 343 644 343Z"/>
+      <path id="estrela-nordeste" d="M850 327 856 343 872 343 859 353 864 369 850 359 836 369 841 353 828 343 844 343Z"/>
+      <path id="estrela-sudoeste" d="M650 531 656 547 672 547 659 557 664 573 650 563 636 573 641 557 628 547 644 547Z"/>
+      <path id="estrela-sudeste" d="M850 531 856 547 872 547 859 557 864 573 850 563 836 573 841 557 828 547 844 547Z"/>
+    </g>
+  </g>
+</svg>
